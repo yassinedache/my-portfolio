@@ -1,755 +1,962 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Yassine Abderrezak Dache - Software Engineer Portfolio. Building delightful web experiences with clean code and beautiful UI.">
-    <meta name="keywords" content="software engineer, web developer, frontend, backend, portfolio">
-    <meta name="author" content="Yassine Abderrezak Dache">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Yassine Abderrezak Dache - Software Engineer Portfolio. Building delightful web experiences with clean code and beautiful UI."
+    />
+    <meta
+      name="keywords"
+      content="software engineer, web developer, frontend, backend, portfolio"
+    />
+    <meta name="author" content="Yassine Abderrezak Dache" />
     <title>Yassine Abderrezak Dache | Software Engineer</title>
-    <link rel="icon" href="images/logo.png">
-    <link rel="shortcut icon" href="images/logo.png">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
-<body>
+    <link rel="icon" href="images/logo.png" />
+    <link rel="shortcut icon" href="images/logo.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
     <!-- Custom Cursor -->
     <div class="cursor"></div>
     <div class="cursor-follower"></div>
 
     <!-- Loading Screen -->
     <div class="loading-screen">
-        <div class="loading-content">
-            <div class="loading-logo">YAD</div>
-            <div class="loading-bar"></div>
-        </div>
+      <div class="loading-content">
+        <div class="loading-logo">YAD</div>
+        <div class="loading-bar"></div>
+      </div>
     </div>
 
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#home" class="nav-logo">YAD<span class="logo-dot">.</span></a>
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="#home" class="nav-link active">Home</a></li>
-                <li><a href="#certificates" class="nav-link">Certificates</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-            <div class="nav-right">
-                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-                    <i class="fas fa-moon"></i>
-                </button>
-                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-            </div>
+      <div class="nav-container">
+        <a href="#home" class="nav-logo">YAD<span class="logo-dot">.</span></a>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#certificates" class="nav-link">Certificates</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle theme"
+          >
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
         </div>
+      </div>
     </nav>
 
     <!-- Back to Top Button -->
     <button class="back-to-top" id="backToTop" aria-label="Back to top">
-        <i class="fas fa-arrow-up"></i>
+      <i class="fas fa-arrow-up"></i>
     </button>
 
     <!-- Home Section -->
     <section id="home" class="hero-section">
-        <div class="floating-shapes">
-            <div class="shape shape-1"></div>
-            <div class="shape shape-2"></div>
-            <div class="shape shape-3"></div>
-            <div class="shape shape-4"></div>
-        </div>
-        
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <p class="hero-greeting">👋 Hello, I'm</p>
-                    <h1 class="hero-title">Yassine Abderrezak Dache</h1>
-                    <div class="hero-subtitle">
-                        <span class="typing-text">Computer Science Student | Software Engineer</span>
-                    </div>
-                    <p class="hero-tagline">
-                        Building real projects with modern technologies, passionate about AI and solving complex problems.
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-primary">
-                            <span>View My Projects</span>
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                        <a href="images/CV.pdf" class="btn btn-secondary" download="Yassine_Dache_CV.pdf">
-                            <span>Download CV</span>
-                            <i class="fas fa-download"></i>
-                        </a>
-                    </div>
-                </div>
+      <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+      </div>
+
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <p class="hero-greeting">👋 Hello, I'm</p>
+            <h1 class="hero-title">Yassine Abderrezak Dache</h1>
+            <div class="hero-subtitle">
+              <span class="typing-text"
+                >Computer Science Student | Software Engineer</span
+              >
             </div>
-            
-            <div class="hero-visual">
-                <div class="profile-card">
-                    <div class="profile-image">
-                        <img src="images/yad.jpeg" alt="Yassine Abderrezak Dache">
-                        <div class="profile-glow"></div>
-                    </div>
-                </div>
+            <p class="hero-tagline">
+              Building real projects with modern technologies, passionate about
+              AI and solving complex problems.
+            </p>
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn-primary">
+                <span>View My Projects</span>
+                <i class="fas fa-arrow-right"></i>
+              </a>
+              <a
+                href="images/CV.pdf"
+                class="btn btn-secondary"
+                download="Yassine_Dache_CV.pdf"
+              >
+                <span>Download CV</span>
+                <i class="fas fa-download"></i>
+              </a>
             </div>
+          </div>
         </div>
-        
-        <div class="scroll-indicator">
-            <span>Scroll Down</span>
-            <i class="fas fa-chevron-down"></i>
+
+        <div class="hero-visual">
+          <div class="profile-card">
+            <div class="profile-image">
+              <img src="images/yad.jpeg" alt="Yassine Abderrezak Dache" />
+              <div class="profile-glow"></div>
+            </div>
+          </div>
         </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <span>Scroll Down</span>
+        <i class="fas fa-chevron-down"></i>
+      </div>
     </section>
 
     <!-- Certificates Section -->
     <section id="certificates" class="section certificates-section">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Certificates</h2>
-                <p class="section-subtitle">Professional certifications and achievements</p>
-            </div>
-            
-            <div class="filter-tabs">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="other">Professional Development</button>
-            </div>
-            
-            <div class="certificates-grid">
-                <!-- Certificate Card 1 -->
-                <div class="certificate-card glass-card" data-category="other" data-cert-image="images/certificat experia.jpg">
-                    <div class="cert-icon">
-                        <i class="fas fa-certificate"></i>
-                    </div>
-                    <h3 class="cert-title">Experia Certificate</h3>
-                    <p class="cert-issuer">OpenMindsClub</p>
-                    <p class="cert-date">2025</p>
-                    <p class="cert-description">
-                        Professional certification demonstrating competency and achievement in specialized training.
-                    </p>
-                    <div class="cert-badge">Verified</div>
-                </div>
-                
-                <!-- Certificate Card 2 -->
-                <div class="certificate-card glass-card" data-category="other" data-cert-image="images/CertificatDaccomplissement_Learning Data Analytics 1 Foundations.jpg">
-                    <div class="cert-icon">
-                        <i class="fas fa-chart-bar"></i>
-                    </div>
-                    <h3 class="cert-title">Learning Data Analytics</h3>
-                    <p class="cert-issuer">LinkedIn Learning</p>
-                    <p class="cert-date">2025</p>
-                    <p class="cert-description">
-                        Comprehensive training in data analytics, visualization, and insights extraction from complex datasets.
-                    </p>
-                    <div class="cert-badge">Verified</div>
-                </div>
-                
-                <!-- Certificate Card 3 -->
-                <div class="certificate-card glass-card" data-category="other" data-cert-image="images/CertificatDaccomplissement_Developing Your Emotional Intelligence.jpg">
-                    <div class="cert-icon">
-                        <i class="fas fa-heart"></i>
-                    </div>
-                    <h3 class="cert-title">Developing Your Emotional Intelligence</h3>
-                    <p class="cert-issuer">LinkedIn Learning</p>
-                    <p class="cert-date">2025</p>
-                    <p class="cert-description">
-                        Training focused on emotional intelligence development, self-awareness, and interpersonal skills.
-                    </p>
-                    <div class="cert-badge">Verified</div>
-                </div>
-                
-                <!-- Certificate Card 4 -->
-                <div class="certificate-card glass-card" data-category="other" data-cert-image="images/EF SET Certificate.jpg">
-                    <div class="cert-icon">
-                        <i class="fas fa-language"></i>
-                    </div>
-                    <h3 class="cert-title">EF SET English Certificate</h3>
-                    <p class="cert-issuer">EF Standard English Test</p>
-                    <p class="cert-date">2025</p>
-                    <p class="cert-description">
-                        Standardized English proficiency test measuring reading and listening comprehension skills.
-                    </p>
-                    <div class="cert-badge">Verified</div>
-                </div>
-                
-                <!-- Certificate Card 5 -->
-                <div class="certificate-card glass-card" data-category="other" data-cert-image="images/TCF.jpg">
-                    <div class="cert-icon">
-                        <i class="fas fa-language"></i>
-                    </div>
-                    <h3 class="cert-title">TCF - Test de Connaissance du Français</h3>
-                    <p class="cert-issuer">France Éducation International</p>
-                    <p class="cert-date">2025</p>
-                    <p class="cert-description">
-                        French language proficiency test certifying knowledge and mastery of the French language.
-                    </p>
-                    <div class="cert-badge">Verified</div>
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Certificates</h2>
+          <p class="section-subtitle">
+            Professional certifications and achievements
+          </p>
         </div>
+
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="other">
+            Professional Development
+          </button>
+        </div>
+
+        <div class="certificates-grid">
+          <!-- Certificate Card 1 -->
+          <div
+            class="certificate-card glass-card"
+            data-category="other"
+            data-cert-image="images/certificat experia.jpg"
+          >
+            <div class="cert-icon">
+              <i class="fas fa-certificate"></i>
+            </div>
+            <h3 class="cert-title">Experia Certificate</h3>
+            <p class="cert-issuer">OpenMindsClub</p>
+            <p class="cert-date">2025</p>
+            <p class="cert-description">
+              Professional certification demonstrating competency and
+              achievement in specialized training.
+            </p>
+            <div class="cert-badge">Verified</div>
+          </div>
+
+          <!-- Certificate Card 2 -->
+          <div
+            class="certificate-card glass-card"
+            data-category="other"
+            data-cert-image="images/CertificatDaccomplissement_Learning Data Analytics 1 Foundations.jpg"
+          >
+            <div class="cert-icon">
+              <i class="fas fa-chart-bar"></i>
+            </div>
+            <h3 class="cert-title">Learning Data Analytics</h3>
+            <p class="cert-issuer">LinkedIn Learning</p>
+            <p class="cert-date">2025</p>
+            <p class="cert-description">
+              Comprehensive training in data analytics, visualization, and
+              insights extraction from complex datasets.
+            </p>
+            <div class="cert-badge">Verified</div>
+          </div>
+
+          <!-- Certificate Card 3 -->
+          <div
+            class="certificate-card glass-card"
+            data-category="other"
+            data-cert-image="images/CertificatDaccomplissement_Developing Your Emotional Intelligence.jpg"
+          >
+            <div class="cert-icon">
+              <i class="fas fa-heart"></i>
+            </div>
+            <h3 class="cert-title">Developing Your Emotional Intelligence</h3>
+            <p class="cert-issuer">LinkedIn Learning</p>
+            <p class="cert-date">2025</p>
+            <p class="cert-description">
+              Training focused on emotional intelligence development,
+              self-awareness, and interpersonal skills.
+            </p>
+            <div class="cert-badge">Verified</div>
+          </div>
+
+          <!-- Certificate Card 4 -->
+          <div
+            class="certificate-card glass-card"
+            data-category="other"
+            data-cert-image="images/EF SET Certificate.jpg"
+          >
+            <div class="cert-icon">
+              <i class="fas fa-language"></i>
+            </div>
+            <h3 class="cert-title">EF SET English Certificate</h3>
+            <p class="cert-issuer">EF Standard English Test</p>
+            <p class="cert-date">2025</p>
+            <p class="cert-description">
+              Standardized English proficiency test measuring reading and
+              listening comprehension skills.
+            </p>
+            <div class="cert-badge">Verified</div>
+          </div>
+
+          <!-- Certificate Card 5 -->
+          <div
+            class="certificate-card glass-card"
+            data-category="other"
+            data-cert-image="images/TCF.jpg"
+          >
+            <div class="cert-icon">
+              <i class="fas fa-language"></i>
+            </div>
+            <h3 class="cert-title">TCF - Test de Connaissance du Français</h3>
+            <p class="cert-issuer">France Éducation International</p>
+            <p class="cert-date">2025</p>
+            <p class="cert-description">
+              French language proficiency test certifying knowledge and mastery
+              of the French language.
+            </p>
+            <div class="cert-badge">Verified</div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Skills Section -->
     <section id="skills" class="section skills-section">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Skills</h2>
-                <p class="section-subtitle">Technologies and tools I work with</p>
-            </div>
-            
-            <div class="skills-intro">
-                <p>Computer Science student at USTHB with a strong interest in software engineering, artificial intelligence, and applied mathematics. I enjoy building real projects, learning modern technologies, and solving complex problems through clean and thoughtful design.</p>
-            </div>
-            
-            <div class="skills-container">
-                <!-- Frontend Skills -->
-                <div class="skill-category glass-card">
-                    <div class="category-header">
-                        <i class="fas fa-palette"></i>
-                        <h3>Frontend</h3>
-                    </div>
-                    <div class="skills-list">
-                        <div class="skill-item">
-                            <i class="fab fa-html5"></i>
-                            <span>HTML5</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-css3-alt"></i>
-                            <span>CSS3</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-js"></i>
-                            <span>JavaScript</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-bootstrap"></i>
-                            <span>Bootstrap</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-react"></i>
-                            <span>React</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-palette"></i>
-                            <span>UI/UX Design</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Backend Skills -->
-                <div class="skill-category glass-card">
-                    <div class="category-header">
-                        <i class="fas fa-server"></i>
-                        <h3>Backend & Programming</h3>
-                    </div>
-                    <div class="skills-list">
-                        <div class="skill-item">
-                            <i class="fab fa-python"></i>
-                            <span>Python</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-code"></i>
-                            <span>C</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-brain"></i>
-                            <span>Machine Learning</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-flask"></i>
-                            <span>Flask</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-leaf"></i>
-                            <span>Django</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <span>SQL</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-code-branch"></i>
-                            <span>Algorithms</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-project-diagram"></i>
-                            <span>Data Structures</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- DevOps & Tools -->
-                <div class="skill-category glass-card">
-                    <div class="category-header">
-                        <i class="fas fa-tools"></i>
-                        <h3>AI & Tools</h3>
-                    </div>
-                    <div class="skills-list">
-                        <div class="skill-item">
-                            <i class="fas fa-robot"></i>
-                            <span>AI/ML</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-chart-line"></i>
-                            <span>Data Analysis</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-git-alt"></i>
-                            <span>Git</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-github"></i>
-                            <span>GitHub</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-linux"></i>
-                            <span>Linux</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-bezier-curve"></i>
-                            <span>Genetic Algorithms</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-calculator"></i>
-                            <span>Mathematics</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-pencil-ruler"></i>
-                            <span>Graphic Design</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Skills</h2>
+          <p class="section-subtitle">Technologies and tools I work with</p>
         </div>
+
+        <div class="skills-intro">
+          <p>
+            Computer Science student at USTHB with a strong interest in software
+            engineering, artificial intelligence, and applied mathematics. I
+            enjoy building real projects, learning modern technologies, and
+            solving complex problems through clean and thoughtful design.
+          </p>
+        </div>
+
+        <div class="skills-container">
+          <!-- Frontend Skills -->
+          <div class="skill-category glass-card">
+            <div class="category-header">
+              <i class="fas fa-palette"></i>
+              <h3>Frontend</h3>
+            </div>
+            <div class="skills-list">
+              <div class="skill-item">
+                <i class="fab fa-html5"></i>
+                <span>HTML5</span>
+              </div>
+              <div class="skill-item">
+                <i class="fab fa-css3-alt"></i>
+                <span>CSS3</span>
+              </div>
+              <div class="skill-item">
+                <i class="fab fa-js"></i>
+                <span>JavaScript</span>
+              </div>
+              <div class="skill-item">
+                <i class="fab fa-bootstrap"></i>
+                <span>Bootstrap</span>
+              </div>
+              <div class="skill-item">
+                <i class="fab fa-react"></i>
+                <span>React</span>
+              </div>
+              <div class="skill-item">
+                <i class="fas fa-palette"></i>
+                <span>UI/UX Design</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend Skills -->
+          <div class="skill-category glass-card">
+            <div class="category-header">
+              <i class="fas fa-server"></i>
+              <h3>Backend & Programming</h3>
+            </div>
+            <div class="skills-list">
+              <div class="skill-item">
+                <i class="fab fa-python"></i>
+                <span>Python</span>
+              </div>
+              <div class="skill-item">
+                <i class="fas fa-code"></i>
+                <span>C</span>
+              </div>
+              <div class="skill-item">
+                <i class="fas fa-brain"></i>
+                <span>Machine Learning</span>
+              </div>
+              <div class="skill-item">
+                <i class="fas fa-flask"></i>
+                <span>Flask</span>
+              </div>
+              <div class="skill-item">
+                <i class="fas fa-leaf"></i>
+                <span>Django</span>
+              </div>
+              <div class="skill-item">
+                <i class="fas fa-database"></i>
+                <span>SQL</span>
+              </div>
+              <div class="skill-item">
+                <i class="fas fa-code-branch"></i>
+                <span>Algorithms</span>
+              </div>
+              <div class="skill-item">
+                <i class="fas fa-project-diagram"></i>
+                <span>Data Structures</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- DevOps & Tools -->
+          <div class="skill-category glass-card">
+            <div class="category-header">
+              <i class="fas fa-tools"></i>
+              <h3>AI & Tools</h3>
+            </div>
+            <div class="skills-list">
+              <div class="skill-item">
+                <i class="fas fa-robot"></i>
+                <span>AI/ML</span>
+              </div>
+              <div class="skill-item">
+                <i class="fas fa-chart-line"></i>
+                <span>Data Analysis</span>
+              </div>
+              <div class="skill-item">
+                <i class="fab fa-git-alt"></i>
+                <span>Git</span>
+              </div>
+              <div class="skill-item">
+                <i class="fab fa-github"></i>
+                <span>GitHub</span>
+              </div>
+              <div class="skill-item">
+                <i class="fab fa-linux"></i>
+                <span>Linux</span>
+              </div>
+              <div class="skill-item">
+                <i class="fas fa-bezier-curve"></i>
+                <span>Genetic Algorithms</span>
+              </div>
+              <div class="skill-item">
+                <i class="fas fa-calculator"></i>
+                <span>Mathematics</span>
+              </div>
+              <div class="skill-item">
+                <i class="fas fa-pencil-ruler"></i>
+                <span>Graphic Design</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Projects Section -->
     <section id="projects" class="section projects-section">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Projects</h2>
-                <p class="section-subtitle">Recent work and personal projects</p>
-            </div>
-            
-            <div class="filter-tabs">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="web-app">Web Apps</button>
-                <button class="filter-btn" data-filter="api">APIs</button>
-                <button class="filter-btn" data-filter="ui">UI Experiments</button>
-            </div>
-            
-            <div class="projects-grid">
-                <!-- Project Card 1 -->
-                <div class="project-card" data-category="web-app">
-                    <div class="project-image">
-                        <img src="images/Bug.png" alt="BugPredictor">
-                        <div class="project-overlay">
-                            <div class="project-details">
-                                <h3>BugPredictor</h3>
-                                <p>Full end-to-end platform designed to predict software defects using machine learning, enhanced with genetic algorithm optimization. Complete Python backend with interactive frontend.</p>
-                                <div class="project-features">
-                                    <span><i class="fas fa-check"></i> Machine Learning</span>
-                                    <span><i class="fas fa-check"></i> Genetic Algorithm</span>
-                                    <span><i class="fas fa-check"></i> Data Visualization</span>
-                                    <span><i class="fas fa-check"></i> Python Backend</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">BugPredictor</h3>
-                        <p class="project-description">
-                            ML-powered platform for predicting software defects with genetic algorithm optimization.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-badge">Python</span>
-                            <span class="tech-badge">Machine Learning</span>
-                            <span class="tech-badge">Genetic Algorithm</span>
-                            <span class="tech-badge">Flask</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/yassinedache/bugpredictor" class="project-btn" target="_blank">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Project Card 2 -->
-                <div class="project-card" data-category="web-app">
-                    <div class="project-image">
-                        <img src="images/Rh.png" alt="Human Resources Management System">
-                        <div class="project-overlay">
-                            <div class="project-details">
-                                <h3>HR Management System</h3>
-                                <p>Complete web-based Human Resources Management System that centralizes, automates, and secures essential HR processes such as employee management.</p>
-                                <div class="project-features">
-                                    <span><i class="fas fa-check"></i> Employee Management</span>
-                                    <span><i class="fas fa-check"></i> Automated Processes</span>
-                                    <span><i class="fas fa-check"></i> Secure Database</span>
-                                    <span><i class="fas fa-check"></i> Web Dashboard</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">HR Management System</h3>
-                        <p class="project-description">
-                            Full-stack HRMS for centralizing and automating human resources operations.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-badge">Python</span>
-                            <span class="tech-badge">Flask/Django</span>
-                            <span class="tech-badge">SQL</span>
-                            <span class="tech-badge">HTML/CSS</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/yassinedache/Information-System-for-Human-Resources-Management-HRMS" class="project-btn" target="_blank">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Project Card 3 -->
-                <div class="project-card" data-category="ui">
-                    <div class="project-image">
-                        <img src="images/ElonMusk.png" alt="Elon Musk Biography">
-                        <div class="project-overlay">
-                            <div class="project-details">
-                                <h3>Elon Musk Biography</h3>
-                                <p>Multi-page, fully responsive website dedicated to presenting the life, businesses, innovations, and influence of Elon Musk with modern design.</p>
-                                <div class="project-features">
-                                    <span><i class="fas fa-check"></i> Multi-page Layout</span>
-                                    <span><i class="fas fa-check"></i> Responsive Design</span>
-                                    <span><i class="fas fa-check"></i> Interactive UI</span>
-                                    <span><i class="fas fa-check"></i> Modern Styling</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Elon Musk Biography</h3>
-                        <p class="project-description">
-                            Interactive biographical website showcasing Elon Musk's journey and innovations.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-badge">HTML5</span>
-                            <span class="tech-badge">CSS3</span>
-                            <span class="tech-badge">JavaScript</span>
-                            <span class="tech-badge">Responsive</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/yassinedache/Elon-Musk-biographie" class="project-btn" target="_blank">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Project Card 4 - Smart House -->
-                <div class="project-card" data-category="ui">
-                    <div class="project-image">
-                        <img src="images/SmartHouse.png" alt="Smart House UI/UX">
-                        <div class="project-overlay">
-                            <div class="project-details">
-                                <h3>Smart House</h3>
-                                <p>Modern UI/UX design for a smart home control application. Features intuitive controls, elegant interface, and seamless user experience for managing home automation systems.</p>
-                                <div class="project-features">
-                                    <span><i class="fas fa-check"></i> Modern Interface</span>
-                                    <span><i class="fas fa-check"></i> User-Centric Design</span>
-                                    <span><i class="fas fa-check"></i> Interactive Prototype</span>
-                                    <span><i class="fas fa-check"></i> Responsive Layout</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Smart House</h3>
-                        <p class="project-description">
-                            Intuitive UI/UX design for smart home automation with modern aesthetics and user flow.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-badge">Figma</span>
-                            <span class="tech-badge">UI Design</span>
-                            <span class="tech-badge">UX Research</span>
-                            <span class="tech-badge">Prototyping</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://www.figma.com/design/uA8RZfgtoHnKFH3CcvBMWk/Smart-House?node-id=0-1&t=pRNb6z2f2gA1BM29-1" class="project-btn" target="_blank">
-                                <i class="fab fa-figma"></i> View on Figma
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Project Card 5 - Progres -->
-                <div class="project-card" data-category="ui">
-                    <div class="project-image">
-                        <img src="images/Progres.png" alt="Progres UI/UX">
-                        <div class="project-overlay">
-                            <div class="project-details">
-                                <h3>Progres </h3>
-                                <p>Comprehensive UI/UX design project showcasing creative design solutions, modern layouts, and attention to detail for digital products and user interfaces.</p>
-                                <div class="project-features">
-                                    <span><i class="fas fa-check"></i> Creative Design</span>
-                                    <span><i class="fas fa-check"></i> Modern UI</span>
-                                    <span><i class="fas fa-check"></i> Design System</span>
-                                    <span><i class="fas fa-check"></i> Visual Hierarchy</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Progres </h3>
-                        <p class="project-description">
-                            Creative UI/UX design project featuring modern design principles and visual excellence.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-badge">Figma</span>
-                            <span class="tech-badge">UI Design</span>
-                            <span class="tech-badge">Visual Design</span>
-                            <span class="tech-badge">Branding</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://www.figma.com/design/4H8ZwuXtvbB2yFFSYeHz72/dzigners?node-id=0-1&t=Lt7j8Fo257eaebpL-1" class="project-btn" target="_blank">
-                                <i class="fab fa-figma"></i> View on Figma
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">Recent work and personal projects</p>
         </div>
+
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web-app">Web Apps</button>
+          <button class="filter-btn" data-filter="api">APIs</button>
+          <button class="filter-btn" data-filter="ui">UI Experiments</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project Card 1 -->
+          <div class="project-card" data-category="web-app">
+            <div class="project-image">
+              <img src="images/Bug.png" alt="BugPredictor" />
+              <div class="project-overlay">
+                <div class="project-details">
+                  <h3>BugPredictor</h3>
+                  <p>
+                    Full end-to-end platform designed to predict software
+                    defects using machine learning, enhanced with genetic
+                    algorithm optimization. Complete Python backend with
+                    interactive frontend.
+                  </p>
+                  <div class="project-features">
+                    <span><i class="fas fa-check"></i> Machine Learning</span>
+                    <span><i class="fas fa-check"></i> Genetic Algorithm</span>
+                    <span><i class="fas fa-check"></i> Data Visualization</span>
+                    <span><i class="fas fa-check"></i> Python Backend</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">BugPredictor</h3>
+              <p class="project-description">
+                ML-powered platform for predicting software defects with genetic
+                algorithm optimization.
+              </p>
+              <div class="project-tech">
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge">Machine Learning</span>
+                <span class="tech-badge">Genetic Algorithm</span>
+                <span class="tech-badge">Flask</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/yassinedache/bugpredictor"
+                  class="project-btn"
+                  target="_blank"
+                >
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 2 -->
+          <div class="project-card" data-category="web-app">
+            <div class="project-image">
+              <img
+                src="images/Rh.png"
+                alt="Human Resources Management System"
+              />
+              <div class="project-overlay">
+                <div class="project-details">
+                  <h3>HR Management System</h3>
+                  <p>
+                    Complete web-based Human Resources Management System that
+                    centralizes, automates, and secures essential HR processes
+                    such as employee management.
+                  </p>
+                  <div class="project-features">
+                    <span
+                      ><i class="fas fa-check"></i> Employee Management</span
+                    >
+                    <span
+                      ><i class="fas fa-check"></i> Automated Processes</span
+                    >
+                    <span><i class="fas fa-check"></i> Secure Database</span>
+                    <span><i class="fas fa-check"></i> Web Dashboard</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">HR Management System</h3>
+              <p class="project-description">
+                Full-stack HRMS for centralizing and automating human resources
+                operations.
+              </p>
+              <div class="project-tech">
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge">Flask/Django</span>
+                <span class="tech-badge">SQL</span>
+                <span class="tech-badge">HTML/CSS</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/yassinedache/Information-System-for-Human-Resources-Management-HRMS"
+                  class="project-btn"
+                  target="_blank"
+                >
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 3 -->
+          <div class="project-card" data-category="ui">
+            <div class="project-image">
+              <img src="images/ElonMusk.png" alt="Elon Musk Biography" />
+              <div class="project-overlay">
+                <div class="project-details">
+                  <h3>Elon Musk Biography</h3>
+                  <p>
+                    Multi-page, fully responsive website dedicated to presenting
+                    the life, businesses, innovations, and influence of Elon
+                    Musk with modern design.
+                  </p>
+                  <div class="project-features">
+                    <span><i class="fas fa-check"></i> Multi-page Layout</span>
+                    <span><i class="fas fa-check"></i> Responsive Design</span>
+                    <span><i class="fas fa-check"></i> Interactive UI</span>
+                    <span><i class="fas fa-check"></i> Modern Styling</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Elon Musk Biography</h3>
+              <p class="project-description">
+                Interactive biographical website showcasing Elon Musk's journey
+                and innovations.
+              </p>
+              <div class="project-tech">
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3</span>
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">Responsive</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/yassinedache/Elon-Musk-biographie"
+                  class="project-btn"
+                  target="_blank"
+                >
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 4 - Smart House -->
+          <div class="project-card" data-category="ui">
+            <div class="project-image">
+              <img src="images/SmartHouse.png" alt="Smart House UI/UX" />
+              <div class="project-overlay">
+                <div class="project-details">
+                  <h3>Smart House</h3>
+                  <p>
+                    Modern UI/UX design for a smart home control application.
+                    Features intuitive controls, elegant interface, and seamless
+                    user experience for managing home automation systems.
+                  </p>
+                  <div class="project-features">
+                    <span><i class="fas fa-check"></i> Modern Interface</span>
+                    <span
+                      ><i class="fas fa-check"></i> User-Centric Design</span
+                    >
+                    <span
+                      ><i class="fas fa-check"></i> Interactive Prototype</span
+                    >
+                    <span><i class="fas fa-check"></i> Responsive Layout</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Smart House</h3>
+              <p class="project-description">
+                Intuitive UI/UX design for smart home automation with modern
+                aesthetics and user flow.
+              </p>
+              <div class="project-tech">
+                <span class="tech-badge">Figma</span>
+                <span class="tech-badge">UI Design</span>
+                <span class="tech-badge">UX Research</span>
+                <span class="tech-badge">Prototyping</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://www.figma.com/design/uA8RZfgtoHnKFH3CcvBMWk/Smart-House?node-id=0-1&t=pRNb6z2f2gA1BM29-1"
+                  class="project-btn"
+                  target="_blank"
+                >
+                  <i class="fab fa-figma"></i> View on Figma
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 5 - Progres -->
+          <div class="project-card" data-category="ui">
+            <div class="project-image">
+              <img src="images/Progres.png" alt="Progres UI/UX" />
+              <div class="project-overlay">
+                <div class="project-details">
+                  <h3>Progres</h3>
+                  <p>
+                    Comprehensive UI/UX design project showcasing creative
+                    design solutions, modern layouts, and attention to detail
+                    for digital products and user interfaces.
+                  </p>
+                  <div class="project-features">
+                    <span><i class="fas fa-check"></i> Creative Design</span>
+                    <span><i class="fas fa-check"></i> Modern UI</span>
+                    <span><i class="fas fa-check"></i> Design System</span>
+                    <span><i class="fas fa-check"></i> Visual Hierarchy</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Progres</h3>
+              <p class="project-description">
+                Creative UI/UX design project featuring modern design principles
+                and visual excellence.
+              </p>
+              <div class="project-tech">
+                <span class="tech-badge">Figma</span>
+                <span class="tech-badge">UI Design</span>
+                <span class="tech-badge">Visual Design</span>
+                <span class="tech-badge">Branding</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://www.figma.com/design/4H8ZwuXtvbB2yFFSYeHz72/dzigners?node-id=0-1&t=Lt7j8Fo257eaebpL-1"
+                  class="project-btn"
+                  target="_blank"
+                >
+                  <i class="fab fa-figma"></i> View on Figma
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 6 - YaliDrive -->
+          <div class="project-card" data-category="ui">
+            <div class="project-image">
+              <img src="images/Yalidrive.png" alt="YaliDrive" />
+              <div class="project-overlay">
+                <div class="project-details">
+                  <h3>YaliDrive</h3>
+                  <p>
+                    A delivery application design focused on solving the
+                    last-mile problem with innovative solutions for efficient
+                    package delivery and logistics management.
+                  </p>
+                  <div class="project-features">
+                    <span><i class="fas fa-check"></i> Route Optimization</span>
+                    <span><i class="fas fa-check"></i> Real-time Tracking</span>
+                    <span><i class="fas fa-check"></i> Delivery Solutions</span>
+                    <span><i class="fas fa-check"></i> Last-mile Focus</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">YaliDrive</h3>
+              <p class="project-description">
+                Delivery app design solving last-mile logistics with route
+                optimization and real-time tracking.
+              </p>
+              <div class="project-tech">
+                <span class="tech-badge">Figma</span>
+                <span class="tech-badge">Canva</span>
+                <span class="tech-badge">UI Design</span>
+                <span class="tech-badge">UX Research</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://www.figma.com/design/tfWeMQWR41iqs8AcFnwToP/yalidine?node-id=0-1&t=HWnZJu0cCmLaELjC-1"
+                  class="project-btn"
+                  target="_blank"
+                >
+                  <i class="fab fa-figma"></i> View on Figma
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- About Section -->
     <section id="about" class="section about-section">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">About Me</h2>
-                <p class="section-subtitle">Get to know me better</p>
-            </div>
-            
-            <div class="about-container">
-                <div class="about-visual">
-                    <div class="about-image-wrapper">
-                        <div class="about-image">
-                            <img src="images/yad.jpeg" alt="Yassine Abderrezak Dache">
-                            <div class="image-glow"></div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="about-content">
-                    <div class="about-text">
-                        <h3>Hi there! 👋</h3>
-                        <p>
-                            I'm Yassine Abderrezak Dache, a Computer Science student at USTHB (University of Sciences and Technology Houari Boumediene) with a strong passion for software engineering, artificial intelligence, and applied mathematics. I'm creative and deeply interested in digital technologies, particularly in web development and graphic design.
-                        </p>
-                        <p>
-                            I enjoy building real projects that solve actual problems, learning modern technologies, and tackling complex challenges through clean and thoughtful design. My approach combines technical expertise with creative problem-solving to create impactful solutions.
-                        </p>
-                    </div>
-                    
-                    <div class="about-timeline">
-                        <h4>My Journey</h4>
-                        <div class="timeline">
-                            <div class="timeline-item">
-                                <div class="timeline-dot"></div>
-                                <div class="timeline-content">
-                                    <div class="timeline-year">2025</div>
-                                    <h5>Active Project Development</h5>
-                                    <p>Building ML-powered applications and full-stack web projects</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="timeline-dot"></div>
-                                <div class="timeline-content">
-                                    <div class="timeline-year">2024</div>
-                                    <h5>Computer Science Student</h5>
-                                    <p>Studying and focusing on software engineering and AI</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="timeline-dot"></div>
-                                <div class="timeline-content">
-                                    <div class="timeline-year">2023</div>
-                                    <h5>Web Development </h5>
-                                    <p>Started building responsive websites and learning modern frameworks</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="timeline-dot"></div>
-                                <div class="timeline-content">
-                                    <div class="timeline-year">2022</div>
-                                    <h5>Programming Foundations</h5>
-                                    <p>Began learning C, Python, and core computer science concepts</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="about-interests">
-                        <h4>Things I Enjoy</h4>
-                        <div class="interests-grid">
-                            <div class="interest-item">
-                                <i class="fas fa-code"></i>
-                                <span>Clean Code</span>
-                            </div>
-                            <div class="interest-item">
-                                <i class="fas fa-brain"></i>
-                                <span>AI & ML</span>
-                            </div>
-                            <div class="interest-item">
-                                <i class="fas fa-calculator"></i>
-                                <span>Mathematics</span>
-                            </div>
-                            <div class="interest-item">
-                                <i class="fas fa-palette"></i>
-                                <span>Graphic Design</span>
-                            </div>
-                            <div class="interest-item">
-                                <i class="fas fa-laptop-code"></i>
-                                <span>Web Development</span>
-                            </div>
-                            <div class="interest-item">
-                                <i class="fab fa-osi"></i>
-                                <span>Problem Solving</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">Get to know me better</p>
         </div>
+
+        <div class="about-container">
+          <div class="about-visual">
+            <div class="about-image-wrapper">
+              <div class="about-image">
+                <img src="images/yad.jpeg" alt="Yassine Abderrezak Dache" />
+                <div class="image-glow"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <div class="about-text">
+              <h3>Hi there! 👋</h3>
+              <p>
+                I'm Yassine Abderrezak Dache, a Computer Science student at
+                USTHB (University of Sciences and Technology Houari Boumediene)
+                with a strong passion for software engineering, artificial
+                intelligence, and applied mathematics. I'm creative and deeply
+                interested in digital technologies, particularly in web
+                development and graphic design.
+              </p>
+              <p>
+                I enjoy building real projects that solve actual problems,
+                learning modern technologies, and tackling complex challenges
+                through clean and thoughtful design. My approach combines
+                technical expertise with creative problem-solving to create
+                impactful solutions.
+              </p>
+            </div>
+
+            <div class="about-timeline">
+              <h4>My Journey</h4>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-year">2025</div>
+                    <h5>Active Project Development</h5>
+                    <p>
+                      Building ML-powered applications and full-stack web
+                      projects
+                    </p>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-year">2024</div>
+                    <h5>Computer Science Student</h5>
+                    <p>Studying and focusing on software engineering and AI</p>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-year">2023</div>
+                    <h5>Web Development</h5>
+                    <p>
+                      Started building responsive websites and learning modern
+                      frameworks
+                    </p>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-year">2022</div>
+                    <h5>Programming Foundations</h5>
+                    <p>
+                      Began learning C, Python, and core computer science
+                      concepts
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-interests">
+              <h4>Things I Enjoy</h4>
+              <div class="interests-grid">
+                <div class="interest-item">
+                  <i class="fas fa-code"></i>
+                  <span>Clean Code</span>
+                </div>
+                <div class="interest-item">
+                  <i class="fas fa-brain"></i>
+                  <span>AI & ML</span>
+                </div>
+                <div class="interest-item">
+                  <i class="fas fa-calculator"></i>
+                  <span>Mathematics</span>
+                </div>
+                <div class="interest-item">
+                  <i class="fas fa-palette"></i>
+                  <span>Graphic Design</span>
+                </div>
+                <div class="interest-item">
+                  <i class="fas fa-laptop-code"></i>
+                  <span>Web Development</span>
+                </div>
+                <div class="interest-item">
+                  <i class="fab fa-osi"></i>
+                  <span>Problem Solving</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Contact Section -->
     <section id="contact" class="section contact-section">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Get In Touch</h2>
-                <p class="section-subtitle">Let's work together on your next project</p>
-            </div>
-            
-            <div class="contact-container">
-                <div class="contact-info">
-                    <div class="contact-intro">
-                        <h3>Let's Connect!</h3>
-                        <p>
-                            I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. 
-                            Feel free to reach out!
-                        </p>
-                        <div class="status-badge">
-                            <i class="fas fa-circle"></i>
-                            <span>Open to Work</span>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <div class="contact-text">
-                                <h4>Email</h4>
-                                <a href="mailto:dache.yassine@gmail.com">dache.yassine@gmail.com</a>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <div class="contact-text">
-                                <h4>Location</h4>
-                                <p>Algiers, Algeria</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="social-links">
-                        <a href="https://github.com/yassinedache" target="_blank" class="social-link" aria-label="GitHub">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/yassine-dache/" target="_blank" class="social-link" aria-label="LinkedIn">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                        <a href="https://www.instagram.com/yacinedache/" target="_blank" class="social-link" aria-label="Instagram">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                    </div>
-                </div>
-                
-                <form class="contact-form glass-card" id="contactForm">
-                    <div class="form-group">
-                        <label for="name">Name</label>
-                        <input type="text" id="name" name="name" required>
-                        <span class="form-error"></span>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" required>
-                        <span class="form-error"></span>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="5" required></textarea>
-                        <span class="form-error"></span>
-                    </div>
-                    
-                    <button type="submit" class="btn btn-primary btn-submit">
-                        <span class="btn-text">Send Message</span>
-                        <span class="btn-loader"></span>
-                        <i class="fas fa-paper-plane"></i>
-                    </button>
-                    
-                    <div class="form-message"></div>
-                </form>
-            </div>
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">
+            Let's work together on your next project
+          </p>
         </div>
+
+        <div class="contact-container">
+          <div class="contact-info">
+            <div class="contact-intro">
+              <h3>Let's Connect!</h3>
+              <p>
+                I'm always open to discussing new projects, creative ideas, or
+                opportunities to be part of your vision. Feel free to reach out!
+              </p>
+              <div class="status-badge">
+                <i class="fas fa-circle"></i>
+                <span>Open to Work</span>
+              </div>
+            </div>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="contact-text">
+                  <h4>Email</h4>
+                  <a href="mailto:dache.yassine@gmail.com"
+                    >dache.yassine@gmail.com</a
+                  >
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="contact-text">
+                  <h4>Location</h4>
+                  <p>Algiers, Algeria</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a
+                href="https://github.com/yassinedache"
+                target="_blank"
+                class="social-link"
+                aria-label="GitHub"
+              >
+                <i class="fab fa-github"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/yassine-dache/"
+                target="_blank"
+                class="social-link"
+                aria-label="LinkedIn"
+              >
+                <i class="fab fa-linkedin"></i>
+              </a>
+              <a
+                href="https://www.instagram.com/yacinedache/"
+                target="_blank"
+                class="social-link"
+                aria-label="Instagram"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form glass-card" id="contactForm">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required />
+              <span class="form-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required />
+              <span class="form-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+              ></textarea>
+              <span class="form-error"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">
+              <span class="btn-text">Send Message</span>
+              <span class="btn-loader"></span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+
+            <div class="form-message"></div>
+          </form>
+        </div>
+      </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p>&copy; 2024 Yassine Abderrezak Dache. Crafted with <i class="fas fa-heart"></i> and lots of ☕</p>
-            </div>
+      <div class="container">
+        <div class="footer-content">
+          <p>
+            &copy; 2024 Yassine Abderrezak Dache. Crafted with
+            <i class="fas fa-heart"></i> and lots of ☕
+          </p>
         </div>
+      </div>
     </footer>
 
     <!-- Certificate Modal -->
     <div class="cert-modal" id="certModal">
-        <div class="cert-modal-overlay"></div>
-        <div class="cert-modal-content">
-            <button class="cert-modal-close" id="certModalClose">
-                <i class="fas fa-times"></i>
-            </button>
-            <button class="cert-modal-nav cert-modal-prev" id="certModalPrev">
-                <i class="fas fa-chevron-left"></i>
-            </button>
-            <button class="cert-modal-nav cert-modal-next" id="certModalNext">
-                <i class="fas fa-chevron-right"></i>
-            </button>
-            <div class="cert-modal-body">
-                <img src="" alt="Certificate" id="certModalImage">
-                <div class="cert-modal-info">
-                    <h3 id="certModalTitle"></h3>
-                    <p id="certModalIssuer"></p>
-                    <p id="certModalDate"></p>
-                    <p class="cert-modal-counter"><span id="certCurrentIndex">1</span> / <span id="certTotalCount">5</span></p>
-                </div>
-            </div>
+      <div class="cert-modal-overlay"></div>
+      <div class="cert-modal-content">
+        <button class="cert-modal-close" id="certModalClose">
+          <i class="fas fa-times"></i>
+        </button>
+        <button class="cert-modal-nav cert-modal-prev" id="certModalPrev">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="cert-modal-nav cert-modal-next" id="certModalNext">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="cert-modal-body">
+          <img src="" alt="Certificate" id="certModalImage" />
+          <div class="cert-modal-info">
+            <h3 id="certModalTitle"></h3>
+            <p id="certModalIssuer"></p>
+            <p id="certModalDate"></p>
+            <p class="cert-modal-counter">
+              <span id="certCurrentIndex">1</span> /
+              <span id="certTotalCount">5</span>
+            </p>
+          </div>
         </div>
+      </div>
     </div>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
